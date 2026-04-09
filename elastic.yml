@@ -1,0 +1,11 @@
+# Cluster name
+cluster.name: "docker-cluster"
+
+# Allows it to be accessed from anywhere
+network.host: 0.0.0.0
+
+# Runs it as a single-node mode
+discovery.type: single-node
+
+# Disables Elasticsearch Security Features(For Testing)
+xpack.security.enabled: false

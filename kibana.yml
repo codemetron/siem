@@ -1,0 +1,15 @@
+# Allows it to be accessed from anywhere
+server.host: "0.0.0.0"
+
+# Waiting time before shutting down to power off safely.
+server.shutdownTimeout: "30s"
+
+# Connects to the elasticsearch we just set before
+elasticsearch.hosts: [ "http://es01:9200" ]
+
+# Enables the monitoring UI
+monitoring.ui.container.elasticsearch.enabled: true
+
+# For encrypting the various data in Kibana
+# Many features in Kibana require this key
+xpack.encryptedSavedObjects.encryptionKey: sfjiewcheajfsgdiwashbcyuqyfacgyiheafhgqiXBAHWS
